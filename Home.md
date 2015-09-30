@@ -21,6 +21,16 @@ You must also make it clear that the data is available under the Open Database L
 
 
 
+
+
+
 © 2014 Geofabrik GmbH Karlsruhe
 Geofabrik is a proud member of the OpenStreetMap Foundation.
 Map data from OpenStreetMap, ODbL 1.0
+
+
+
+
+
+We require you to give attribution to the QGIS project and reference the project website somewhere in your book, article, etc. This could be a short paragraph in the Introduction or Preface
+Please routinely explain in your course that QGIS is free and open source software, and actively encourage anyone to contribute, directyl or indirectly, to the project
