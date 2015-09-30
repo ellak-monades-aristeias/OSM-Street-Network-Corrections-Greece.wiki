@@ -8,3 +8,9 @@
 "OSM-Street-Network-Corrections-Attica" [(Attica Wiki Page)](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
 
 [Χρονοδιάγραμμα](Χρονοδιάγραμμα)
+
+How to credit OpenStreetMap
+
+We require that you use the credit “© OpenStreetMap contributors”.
+
+You must also make it clear that the data is available under the Open Database License, and if using our map tiles, that the cartography is licensed as CC BY-SA. You may do this by linking to this copyright page. Alternatively, and as a requirement if you are distributing OSM in a data form, you can name and link directly to the license(s). In media where links are not possible (e.g. printed works), we suggest you direct your readers to openstreetmap.org (perhaps by expanding 'OpenStreetMap' to this full address), to opendatacommons.org, and if relevant, to creativecommons.org.
