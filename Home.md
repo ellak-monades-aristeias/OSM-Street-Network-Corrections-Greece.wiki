@@ -39,3 +39,7 @@ Please routinely explain in your course that QGIS is free and open source softwa
 Contact:
 Γιάννης Δαφέρμος
 jdafermos@yahoo.gr
+
+
+
+Η παράδοση του τελικού shapefile Ελλάδος αντικαθιστά στο σύνολό τους τις επιμέρους παραδόσεις (parts 1, 2, 3, 4) καθώς και το παραδοτέο αρχείο Αττικής του Α' Μέρους.
