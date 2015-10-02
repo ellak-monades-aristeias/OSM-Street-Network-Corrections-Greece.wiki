@@ -1,9 +1,4 @@
 ### Περιεχόμενα
-* Group1
-  * Group1_Item1
-  * Group1_Item2
-  * [Home](Home)
-* Group2
-  * Group2_Item1
-  * Group2_Item2
-  * [Χρονοδιάγραμμα](Χρονοδιάγραμμα)
+* [Αρχική Σελίδα](Home)
+* [Στοιχεία Επικοινωνίας](Contact)
+* [Χρονοδιάγραμμα](Timetable)
