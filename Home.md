@@ -7,21 +7,9 @@
 δεδομένων OSM, παρακαλώ δείτε το "Wiki Page" του έργου
 "OSM-Street-Network-Corrections-Attica" [(Attica Wiki Page)](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
 
-[Χρονοδιάγραμμα](Timetable)
+Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα**", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
-
-
-
-
-
-Contact:
-Γιάννης Δαφέρμος
-jdafermos@yahoo.gr
-
-
-
-Η παράδοση του τελικού shapefile Ελλάδος αντικαθιστά στο σύνολό τους τις επιμέρους παραδόσεις (parts 1, 2, 3, 4) καθώς και το παραδοτέο αρχείο Αττικής του Α' Μέρους.
-
+Δείτε επίσης το [χρονοδιάγραμμα του έργου](Timetable) και τα [στοιχεία επικοινωνίας](Contact).
 
 ### Acknowledgements
 * Map data from [OpenStreetMap](https://www.openstreetmap.org/), ODbL 1.0, © OpenStreetMap contributors
