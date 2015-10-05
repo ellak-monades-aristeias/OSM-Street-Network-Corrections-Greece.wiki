@@ -6,6 +6,8 @@
 
 Δείτε επίσης το [χρονοδιάγραμμα του έργου](Timetable) και τα [στοιχεία επικοινωνίας](Contact).
 
+Μπορείτε να [κατεβάσετε από εδώ τα παραδοτέα αρχεία](https://www.dropbox.com/sh/zuirfdyw40qjmaa/AADnVgnV5dkfuyRs9ugll5s1a?dl=0) του έργου.
+
 ###Πηγές - Acknowledgements
 * Map data from [OpenStreetMap](https://www.openstreetmap.org/), ODbL 1.0, © OpenStreetMap contributors
 * OSM map data downloaded from [Geofabrik](http://download.geofabrik.de/), © 2014 Geofabrik GmbH Karlsruhe
