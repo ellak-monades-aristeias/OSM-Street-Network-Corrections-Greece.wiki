@@ -2,18 +2,9 @@
 
 Το έργο αυτό αποτελεί επέκταση εφαρμογής του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Α’: Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)" στο υπόλοιπο του ελλαδικού χώρου. Για πληροφορίες σχετικά με τη διαδικασία παραγωγής των διορθωμένων δεδομένων OSM, παρακαλώ δείτε το [Wiki Page του έργου "OSM-Street-Network-Corrections-Attica"](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
 
-
-
-
-
-
-
 ###Παραδοτέα Αρχεία
-Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/zuirfdyw40qjmaa/AADnVgnV5dkfuyRs9ugll5s1a?dl=0) του έργου.
 
-
-
-του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - Μέρος Α' Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)":
+Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/zuirfdyw40qjmaa/AADnVgnV5dkfuyRs9ugll5s1a?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα":
 
 * OSM_Street_Network_Corrections_Reports.7z:
   * Διαδικασία_ Διορθώσεων_ OSM_QGIS.pdf: _Λεπτομερής καταγραφή διαδικασίας & εργασιών_
