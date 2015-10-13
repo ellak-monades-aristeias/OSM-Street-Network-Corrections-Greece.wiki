@@ -7,11 +7,13 @@
 Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/zuirfdyw40qjmaa/AADnVgnV5dkfuyRs9ugll5s1a?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα":
 
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
+
 * Roads_corrected_ggrs87_part1of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87_part2of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87_part3of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87_part4of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_ggrs87.7z: _Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
+
 * Roads_corrected_wgs84_part1of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_wgs84_part2of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (υπό την άδεια ODbL 1.0)_
 * Roads_corrected_wgs84_part3of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Αττικής σε WGS'84 (υπό την άδεια ODbL 1.0)_
