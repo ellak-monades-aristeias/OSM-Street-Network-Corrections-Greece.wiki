@@ -1,6 +1,6 @@
 ###Γενικά
 
-Το έργο αυτό αποτελεί επέκταση εφαρμογής του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Α’: Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)" στο υπόλοιπο του ελλαδικού χώρου. Για πληροφορίες σχετικά με τη διαδικασία παραγωγής των διορθωμένων δεδομένων OSM, παρακαλώ δείτε το [Wiki Page του έργου "OSM-Street-Network-Corrections-Attica"](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
+Το έργο αυτό αποτελεί επέκταση εφαρμογής του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Α’: Πιλοτική Εφαρμογή στην Περιφέρεια Αττικής (πλην Νήσων)" ([OSM-Street-Network-Corrections-Attica](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica)) στο υπόλοιπο του ελλαδικού χώρου. Για πληροφορίες σχετικά με τη διαδικασία παραγωγής των διορθωμένων δεδομένων OSM, παρακαλώ δείτε το [Wiki Page του έργου "OSM-Street-Network-Corrections-Attica"](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
 
 ###Παραδοτέα Αρχεία
 
