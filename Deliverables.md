@@ -2,16 +2,6 @@
 
 Μπορείτε να [κατεβάσετε και από Dropbox τα παραδοτέα αρχεία](https://www.dropbox.com/sh/zuirfdyw40qjmaa/AADnVgnV5dkfuyRs9ugll5s1a?dl=0) του έργου "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα" (_ορισμένα αρχεία λόγω του μεγέθους τους δεν στάθηκε δυνατόν να ανέβουν στο repository του έργου_):
 
-* OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
-
-
-
-
-
-
-
-
-
 * Περιεχόμενα των Shapefile Archives (δημοσιευόμενα υπό την άδεια _ODbL 1.0_):
 
 |                    **Αρχείο**                     |                   **Περιγραφή**                     |
@@ -26,9 +16,9 @@
 |[Roads_corrected_ggrs87_part3of4.7z](https://www.dropbox.com/s/g3od7oi0qi71zv1/roads_corrected_ggrs87_part3of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης σε ΕΓΣΑ'87|
 |[Roads_corrected_ggrs87_part4of4.7z](https://www.dropbox.com/s/hoiks7femj34auj/roads_corrected_ggrs87_part4of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε ΕΓΣΑ'87|
 |[**Roads_corrected_ggrs87.7z**](https://www.dropbox.com/s/qo5wh9aafwwotsu/roads_corrected_ggrs87.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 - **τελικό αρχείο Ελλάδας σε ΕΓΣΑ'87**|
+|[OSM_Geofabrik_greece_2015_09_10.shp.zip]()||
 
-
-
+* : _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
 
 
 
