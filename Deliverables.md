@@ -4,7 +4,7 @@
 
 * OSM_Geofabrik_greece_2015_09_10.shp.zip: _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
 
-Διορθωμένα Shapefiles σε WGS'84:
+
 
 
 
@@ -21,21 +21,11 @@
 |[Roads_corrected_wgs84_part3of4.7z](https://www.dropbox.com/s/qwvvzpr8tvuintm/roads_corrected_wgs84_part3of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης σε WGS'84|
 |[Roads_corrected_wgs84_part4of4.7z](https://www.dropbox.com/s/u7jk7x94mgm7127/roads_corrected_wgs84_part4of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε WGS'84|
 |[**Roads_corrected_wgs84.7z**](https://www.dropbox.com/s/o94z93vi98gabli/roads_corrected_wgs84.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε WGS'84 - **τελικό αρχείο Ελλάδας σε WGS'84**|
-
-
-
-
-
-
-
-
-Διορθωμένα Shapefiles σε ΕΓΣΑ'87:
-
-* Roads_corrected_ggrs87_part1of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Πελοποννήσου, Δυτικής Ελλάδας, Στερεάς Ελλάδας, Αττικής (Νήσων) σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
-* Roads_corrected_ggrs87_part2of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Θεσσαλίας, Ηπείρου, Ιονίων Νήσων σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
-* Roads_corrected_ggrs87_part3of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
-* Roads_corrected_ggrs87_part4of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
-* **Roads_corrected_ggrs87.7z**: _Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_ - **τελικό αρχείο Ελλάδας σε ΕΓΣΑ'87**
+|[Roads_corrected_ggrs87_part1of4.7z](https://www.dropbox.com/s/lmo2s3sq2bp0iye/roads_corrected_ggrs87_part1of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Πελοποννήσου, Δυτικής Ελλάδας, Στερεάς Ελλάδας, Αττικής (Νήσων) σε ΕΓΣΑ'87|
+|[Roads_corrected_ggrs87_part2of4.7z](https://www.dropbox.com/s/ycsd8c71gcbnm6w/roads_corrected_ggrs87_part2of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Θεσσαλίας, Ηπείρου, Ιονίων Νήσων σε ΕΓΣΑ'87|
+|[Roads_corrected_ggrs87_part3of4.7z](https://www.dropbox.com/s/g3od7oi0qi71zv1/roads_corrected_ggrs87_part3of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης σε ΕΓΣΑ'87|
+|[Roads_corrected_ggrs87_part4of4.7z](https://www.dropbox.com/s/hoiks7femj34auj/roads_corrected_ggrs87_part4of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε ΕΓΣΑ'87|
+|[**Roads_corrected_ggrs87.7z**](https://www.dropbox.com/s/qo5wh9aafwwotsu/roads_corrected_ggrs87.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 - **τελικό αρχείο Ελλάδας σε ΕΓΣΑ'87**|
 
 
 
@@ -51,11 +41,11 @@
 |   3   |Part 3/4 σε WGS'84||
 |   4   |Part 4/4 σε WGS'84||
 |   5   |**Άξονες Ελλάδας σε WGS'84**|****|
-|   6   |Part 1/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/lmo2s3sq2bp0iye/roads_corrected_ggrs87_part1of4.7z?dl=0|
-|   7   |Part 2/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/ycsd8c71gcbnm6w/roads_corrected_ggrs87_part2of4.7z?dl=0|
-|   8   |Part 3/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/g3od7oi0qi71zv1/roads_corrected_ggrs87_part3of4.7z?dl=0|
-|   9   |Part 4/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/hoiks7femj34auj/roads_corrected_ggrs87_part4of4.7z?dl=0|
-|  10   |**Άξονες Ελλάδας σε ΕΓΣΑ'87**|**https://www.dropbox.com/s/qo5wh9aafwwotsu/roads_corrected_ggrs87.7z?dl=0**|
+|   6   |Part 1/4 σε ΕΓΣΑ'87||
+|   7   |Part 2/4 σε ΕΓΣΑ'87||
+|   8   |Part 3/4 σε ΕΓΣΑ'87||
+|   9   |Part 4/4 σε ΕΓΣΑ'87||
+|  10   |**Άξονες Ελλάδας σε ΕΓΣΑ'87**|****|
 
 Όπου:
   * Part 1/4 = Διορθωμένοι άξονες οδικού δικτύου Πελοποννήσου, Δυτικής Ελλάδας, Στερεάς Ελλάδας, Αττικής (Νήσων)
