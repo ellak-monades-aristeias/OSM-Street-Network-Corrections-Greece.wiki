@@ -20,6 +20,45 @@
 * Roads_corrected_ggrs87_part4of4.7z: _Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_
 * **Roads_corrected_ggrs87.7z**: _Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 (υπό την άδεια ODbL 1.0)_ - **τελικό αρχείο Ελλάδας σε ΕΓΣΑ'87**
 
+
+
+
+
+
+Τα παραδοτέα αρχεία του έργου βρίσκονται στους εξής συνδέσμους:
+
+|       |                          **Παραδοτέο**                            |**URL**|
+|:-----:|:------------------------------------------------------------------|:-----:|
+|   1   |Part 1/4 σε WGS'84|https://www.dropbox.com/s/tt1k35cq4gfozcc/roads_corrected_wgs84_part1of4.7z?dl=0|
+|   2   |Part 2/4 σε WGS'84|https://www.dropbox.com/s/lznwm1xf8bkr0uz/roads_corrected_wgs84_part2of4.7z?dl=0|
+|   3   |Part 3/4 σε WGS'84|https://www.dropbox.com/s/qwvvzpr8tvuintm/roads_corrected_wgs84_part3of4.7z?dl=0|
+|   4   |Part 4/4 σε WGS'84|https://www.dropbox.com/s/u7jk7x94mgm7127/roads_corrected_wgs84_part4of4.7z?dl=0|
+|   5   |**Άξονες Ελλάδας σε WGS'84**|**https://www.dropbox.com/s/o94z93vi98gabli/roads_corrected_wgs84.7z?dl=0**|
+|   6   |Part 1/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/lmo2s3sq2bp0iye/roads_corrected_ggrs87_part1of4.7z?dl=0|
+|   7   |Part 2/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/ycsd8c71gcbnm6w/roads_corrected_ggrs87_part2of4.7z?dl=0|
+|   8   |Part 3/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/g3od7oi0qi71zv1/roads_corrected_ggrs87_part3of4.7z?dl=0|
+|   9   |Part 4/4 σε ΕΓΣΑ'87|https://www.dropbox.com/s/hoiks7femj34auj/roads_corrected_ggrs87_part4of4.7z?dl=0|
+|  10   |**Άξονες Ελλάδας σε ΕΓΣΑ'87**|**https://www.dropbox.com/s/qo5wh9aafwwotsu/roads_corrected_ggrs87.7z?dl=0**|
+
+Όπου:
+  * Part 1/4 = Διορθωμένοι άξονες οδικού δικτύου Πελοποννήσου, Δυτικής Ελλάδας, Στερεάς Ελλάδας, Αττικής (Νήσων)
+  * Part 2/4 = Διορθωμένοι άξονες οδικού δικτύου Θεσσαλίας, Ηπείρου, Ιονίων Νήσων
+  * Part 3/4 = Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης
+  * Part 4/4 = Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Σημειώνεται ότι το **τελικό παραδοτέο shapefile** διορθωμένων αξόνων του ελλαδικού χώρου **του έργου** "Επεξεργασία δεδομένων του OpenStreetMap Project για χρήση από εφαρμογές GIS - **ΜΕΡΟΣ Β’: Επέκταση στην υπόλοιπη Ελλάδα**", εμπεριέχει τα στοιχεία κάθε άλλου παραδοτέου shapefile τόσο του Μέρους Α' όσο και του Μέρους Β' και **προτείνεται η χρήση αυτού** έναντι των υπολοίπων.
 
 ***
