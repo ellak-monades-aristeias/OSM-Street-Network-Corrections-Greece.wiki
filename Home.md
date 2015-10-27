@@ -4,7 +4,7 @@
 
 Για πληροφορίες σχετικά με τη διαδικασία παραγωγής των διορθωμένων δεδομένων OSM, παρακαλώ δείτε το [Wiki Page του έργου "OSM-Street-Network-Corrections-Attica"](https://github.com/ellak-monades-aristeias/OSM-Street-Network-Corrections-Attica/wiki).
 
-Δείτε εδώ τα [Παραδοτέα αρχεία του έργου](Deliverables).
+Δείτε εδώ αναλυτικότερες [πληροφορίες για τα Παραδοτέα](Deliverables).
 
 Δείτε επίσης το [χρονοδιάγραμμα του έργου](Timetable) και τα [στοιχεία επικοινωνίας](Contact).
 
