@@ -16,9 +16,9 @@
 |[Roads_corrected_ggrs87_part3of4.7z](https://www.dropbox.com/s/g3od7oi0qi71zv1/roads_corrected_ggrs87_part3of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Δυτικής Μακεδονίας, Κεντρικής Μακεδονίας, Ανατολικής Μακεδονίας και Θράκης σε ΕΓΣΑ'87|
 |[Roads_corrected_ggrs87_part4of4.7z](https://www.dropbox.com/s/hoiks7femj34auj/roads_corrected_ggrs87_part4of4.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου Βορείου Αιγαίου, Νοτίου Αιγαίου, Κρήτης σε ΕΓΣΑ'87|
 |[**Roads_corrected_ggrs87.7z**](https://www.dropbox.com/s/qo5wh9aafwwotsu/roads_corrected_ggrs87.7z?dl=0)|Διορθωμένοι άξονες οδικού δικτύου όλης της Ελλάδας σε ΕΓΣΑ'87 - **τελικό αρχείο Ελλάδας σε ΕΓΣΑ'87**|
-|[OSM_Geofabrik_greece_2015_09_10.shp.zip]()||
+|[OSM_Geofabrik_greece_2015_09_10.shp.zip](https://www.dropbox.com/s/fval8dqtv7bddg8/OSM_Geofabrik_greece_2015_09_10.shp.zip?dl=0)|Πρωτογενή δεδομένα OSM από το Geofabrik|
 
-* : _Πρωτογενή δεδομένα OSM από το Geofabrik (υπό την άδεια ODbL 1.0)_
+
 
 
 
